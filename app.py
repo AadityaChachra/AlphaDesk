@@ -1,5 +1,5 @@
 """
-Streamlit dashboard for the Autonomous Trading & Portfolio Optimization Agent.
+Streamlit dashboard for the AlphaDesk — Multi-Agent Equity Research.
 User inputs a stock ticker and sees the committee's decision plus full explainability (agent outputs).
 """
 
@@ -41,7 +41,7 @@ def _escape_html(s: str) -> str:
     return html.escape(s).replace("\n", "<br/>") if s else ""
 
 st.set_page_config(
-    page_title="Autonomous Trading & Portfolio Optimization Agent",
+    page_title="AlphaDesk — Multi-Agent Equity Research",
     page_icon="💹",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -99,7 +99,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown('<p class="main-header">💹 Autonomous Trading & Portfolio Optimization Agent</p>', unsafe_allow_html=True)
+st.markdown('<p class="main-header">💹 AlphaDesk — Multi-Agent Equity Research</p>', unsafe_allow_html=True)
 st.markdown(
     '<p class="sub-header">Multi-Agent Investment Committee</p>',
     unsafe_allow_html=True,
@@ -228,7 +228,7 @@ def generate_pdf_report(ticker_sym: str, result: dict, metrics: dict) -> bytes:
         def header(self):
             self.set_font("Helvetica", "B", 16)
             self.set_text_color(30, 58, 95)
-            self.cell(0, 12, "Autonomous Trading & Portfolio Optimization Agent - Report", align="C", new_x="LMARGIN", new_y="NEXT")
+            self.cell(0, 12, "AlphaDesk — Multi-Agent Equity Research - Report", align="C", new_x="LMARGIN", new_y="NEXT")
             self.set_draw_color(30, 58, 95)
             self.line(10, self.get_y(), 200, self.get_y())
             self.ln(6)

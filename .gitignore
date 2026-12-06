@@ -3,3 +3,4 @@ __pycache__/
 *.py[cod]
 .env
 .crewai_storage/
+PRESENTATION_GUIDE.md

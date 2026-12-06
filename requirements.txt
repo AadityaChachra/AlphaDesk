@@ -1,4 +1,4 @@
-# Autonomous Trading & Portfolio Optimization Agent
+# AlphaDesk — Multi-Agent Equity Research
 # Bachelor Thesis - Multi-Agent System
 
 # Core orchestration

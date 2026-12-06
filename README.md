@@ -1,4 +1,4 @@
-# Autonomous Trading & Portfolio Optimization Agent
+# AlphaDesk — Multi-Agent Equity Research
 
 A **Multi-Agent System (MAS)** that simulates an investment committee. The system acts as a "Digital Investment Office" where specialized AI agents (Research, Technical Analysis, Risk/Decision) collaborate to produce an **auditable** Buy/Sell/Hold recommendation with full **explainability (XAI)**.
 
@@ -71,7 +71,7 @@ User Input (Ticker)
 
 ```bash
 git clone <repo-url>
-cd btp-sem8
+cd AlphaDesk
 python -m venv .venv
 # Windows:
 .venv\Scripts\activate
@@ -160,7 +160,3 @@ The system is designed for transparency:
 - **Full reasoning chain** visible: Researcher → Quant → Portfolio Manager
 - **No black-box decisions** — every recommendation can be traced back to specific news, indicators, and synthesis logic
 - **PDF report** preserves the audit trail for offline review
-
-## License
-
-This project is part of a Bachelor Thesis (BTP). Ensure compliance with API provider terms of service when deploying.

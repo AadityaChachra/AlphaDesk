@@ -42,7 +42,7 @@ def _set_provider_key(model: str, api_key: str) -> None:
 
 @CrewBase
 class TradingAgentCrew:
-    """Autonomous Trading & Portfolio Optimization Agent — Multi-Agent Investment Committee."""
+    """AlphaDesk — Multi-Agent Equity Research"""
 
     # CrewBase uses these as paths relative to this file's directory (trading_agent/).
     agents_config = "config/agents.yaml"
